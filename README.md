@@ -1,2 +1,2 @@
 # tiermythologisch
-Tiermythologisch informierte philosophischer Ansätze.
+Tiermythologisch informierte philosophische Ansätze.
